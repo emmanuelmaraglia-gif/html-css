@@ -26,9 +26,17 @@
             background-color: lightgray;
         }
 
-        thead {
+        thead, tfoot {
             background-color: gray;
             color: white;
+        }
+
+          tbody, tr:nth-child(odd) { /* 2n-1 */
+            background-color: White;
+        }
+
+        tbody, tr:nth-child(even) { /* 2n */
+            background-color: lightgray;
         }
 
         td.num {
